@@ -1,8 +1,8 @@
 {
- "version": "v03.05.1",
- "url": "https://github.com/divyabiharidas-gif/klaxa-updates/releases/download/v03.05.1/klaxa-setup-03.05.1.exe",
- "sha256": "94e9bfe9aaa1592bc4fd859137bf64d8c54ae0976923ea0800ff05a1c2450880",
- "notes": "After exit box moved above notes, with a Coach line for each trade",
- "date": "2026-11-20",
+ "version": "v03.05.2",
+ "url": "https://github.com/divyabiharidas-gif/klaxa-updates/releases/download/v03.05.2/klaxa-setup-03.05.2.exe",
+ "sha256": "6295be452d6952beade66fda93dfeaa13df42d7c985cb6b092c29ad4734fa328",
+ "notes": "Dashboard opens on This month",
+ "date": "2026-11-29",
  "revoked": []
 }
