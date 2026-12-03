@@ -1,8 +1,8 @@
 {
- "version": "v03.05.2",
- "url": "https://github.com/divyabiharidas-gif/klaxa-updates/releases/download/v03.05.2/klaxa-setup-03.05.2.exe",
- "sha256": "6295be452d6952beade66fda93dfeaa13df42d7c985cb6b092c29ad4734fa328",
- "notes": "Dashboard opens on This month",
- "date": "2026-11-29",
+ "version": "v03.05.3",
+ "url": "https://github.com/divyabiharidas-gif/klaxa-updates/releases/download/v03.05.3/klaxa-setup-03.05.3.exe",
+ "sha256": "8f940de844437ee6c541d1041a4c8eb1870e10acf63d740907f79ea11770c003",
+ "notes": "Backup file names show the account name",
+ "date": "2026-12-03",
  "revoked": []
 }
